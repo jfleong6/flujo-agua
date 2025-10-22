@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Llenado</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>🧪 Sistema de Llenado</h1>
+    <button id="btnConexion" class="btn">🔌 Conectar</button>
+</header>
+
+<main>
+    <div class="contenedor">
+        <div class="tanque">
+            <div class="agua" id="agua"></div>
+        </div>
+
+        <div class="panel-datos">
+            <h2>Lecturas de Sensores</h2>
+            <p>Peso: <span id="peso">0.0</span> g</p>
+            <p>Nivel: <span id="nivel">0.0</span> cm</p>
+            <p>Flujo: <span id="flujo">0.0</span> L/min</p>
+            <p>Bomba: <span id="bomba">0</span></p>
+        </div>
+
+        <div class="panel-control">
+            <h2>Control de Llenado</h2>
+            <input type="number" id="cantidad" placeholder="Cantidad (ml)">
+            <button id="btnEnviar">Enviar cantidad</button>
+            <button id="btnIniciar">Iniciar proceso</button>
+        </div>
+    </div>
+</main>
+
+<!-- Modal para puertos -->
+<div id="modalPuertos" class="modal">
+    <div class="modal-content">
+        <h3>Seleccionar Puerto COM</h3>
+        <select id="listaPuertos"></select>
+        <button id="btnConectarPuerto">Conectar</button>
+        <button id="btnCerrarModal">Cancelar</button>
+    </div>
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
